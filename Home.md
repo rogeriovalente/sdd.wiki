@@ -10,19 +10,47 @@ Esta Wiki apresenta conceitos, práticas, referências e decisões de governanç
 
 ## Comece pelo que você precisa
 
-| Necessidade | Área Diátaxis | Página recomendada |
-|---|---|---|
-| Aprender executando uma change completa | Tutorial | [Primeira change com OpenSpec](Tutorial-Primeira-Change) |
-| Introduzir OpenSpec em sistema existente | Tutorial | [Adoção em projeto brownfield](Tutorial-Brownfield) |
-| Decidir o que fazer após `apply` | Guia prático | [Alterar uma spec após o apply](Guia-Alterar-Spec-Apos-Apply) |
-| Revisar uma entrega antes do merge | Guia prático | [Revisar change e Pull Request](Guia-Revisar-Change-e-PR) |
-| Definir regras para o time | Guia prático | [Governança corporativa](Guia-Governanca-Corporativa) |
-| Consultar comandos e artefatos | Referência | [Workflow e comandos](Referencia-Workflow-e-Comandos) |
-| Consultar uma sigla, como PR ou ADR | Referência | [Glossário](Referencia-Glossario) |
-| Criar fluxos e gráficos consistentes | Referência | [Padrões visuais](Referencia-Padroes-Visuais) |
-| Entender SDD, BDD, TDD e ADR | Explicação | [SDD e práticas relacionadas](Explicacao-SDD-e-Praticas-Relacionadas) |
-| Entender IA, agentes e contexto | Explicação | [IA e agentes no SDD](Explicacao-IA-e-Agentes) |
-| Entender rastreabilidade e drift | Explicação | [Rastreabilidade e drift](Explicacao-Rastreabilidade-e-Drift) |
+<table>
+<tr>
+<th width="50%">Tutoriais</th>
+<th width="50%">Guias práticos (How-to)</th>
+</tr>
+<tr>
+<td>
+<p><br/>Aprenda passo a passo:
+<br/><br/><a href="Tutorial-Primeira-Change">Criar e executar a primeira change com OpenSpec</a>.
+<br/><br/><a href="Tutorial-Brownfield">Introduzir OpenSpec em um sistema existente (brownfield)</a>.
+</p>
+</td>
+<td>
+<p><br/>Resolva tarefas específicas:
+<br/><br/><a href="Guia-Alterar-Spec-Apos-Apply">Alterar uma spec depois do <code>apply</code></a>.
+<br/><br/><a href="Guia-Revisar-Change-e-PR">Revisar uma change e seu Pull Request antes do merge</a>.
+<br/><br/><a href="Guia-Governanca-Corporativa">Definir regras de governança corporativa</a>.
+</p>
+</td>
+</tr>
+<tr>
+<th width="50%">Explicações e conceitos</th>
+<th width="50%">Referências</th>
+</tr>
+<tr>
+<td>
+<p><br/>Entenda fundamentos e decisões:
+<br/><br/><a href="Explicacao-SDD-e-Praticas-Relacionadas">Relação entre SDD, BDD, TDD e ADR</a>.
+<br/><br/><a href="Explicacao-IA-e-Agentes">IA, agentes e engenharia de contexto no SDD</a>.
+<br/><br/><a href="Explicacao-Rastreabilidade-e-Drift">Rastreabilidade e prevenção de drift</a>.
+</p>
+</td>
+<td>
+<p><br/>Consulte informações técnicas:
+<br/><br/><a href="Referencia-Workflow-e-Comandos">Workflow, comandos e artefatos do OpenSpec</a>.
+<br/><br/><a href="Referencia-Glossario">Glossário de SDD, Git, IA e agentes</a>.
+<br/><br/><a href="Referencia-Padroes-Visuais">Padrões para fluxos Mermaid e gráficos Vega-Lite</a>.
+</p>
+</td>
+</tr>
+</table>
 
 ## O mapa Diátaxis desta Wiki
 
