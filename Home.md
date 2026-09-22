@@ -12,17 +12,17 @@ Esta Wiki apresenta conceitos, práticas, referências e decisões de governanç
 
 | Necessidade | Área Diátaxis | Página recomendada |
 |---|---|---|
-| Aprender executando uma change completa | Tutorial | [[Primeira change com OpenSpec|Tutorial-Primeira-Change]] |
-| Introduzir OpenSpec em sistema existente | Tutorial | [[Adoção em projeto brownfield|Tutorial-Brownfield]] |
-| Decidir o que fazer após `apply` | Guia prático | [[Alterar uma spec após o apply|Guia-Alterar-Spec-Apos-Apply]] |
-| Revisar uma entrega antes do merge | Guia prático | [[Revisar change e Pull Request|Guia-Revisar-Change-e-PR]] |
-| Definir regras para o time | Guia prático | [[Governança corporativa|Guia-Governanca-Corporativa]] |
-| Consultar comandos e artefatos | Referência | [[Workflow e comandos|Referencia-Workflow-e-Comandos]] |
-| Consultar uma sigla, como PR ou ADR | Referência | [[Glossário|Referencia-Glossario]] |
-| Criar fluxos e gráficos consistentes | Referência | [[Padrões visuais|Referencia-Padroes-Visuais]] |
-| Entender SDD, BDD, TDD e ADR | Explicação | [[SDD e práticas relacionadas|Explicacao-SDD-e-Praticas-Relacionadas]] |
-| Entender IA, agentes e contexto | Explicação | [[IA e agentes no SDD|Explicacao-IA-e-Agentes]] |
-| Entender rastreabilidade e drift | Explicação | [[Rastreabilidade e drift|Explicacao-Rastreabilidade-e-Drift]] |
+| Aprender executando uma change completa | Tutorial | [Primeira change com OpenSpec](Tutorial-Primeira-Change) |
+| Introduzir OpenSpec em sistema existente | Tutorial | [Adoção em projeto brownfield](Tutorial-Brownfield) |
+| Decidir o que fazer após `apply` | Guia prático | [Alterar uma spec após o apply](Guia-Alterar-Spec-Apos-Apply) |
+| Revisar uma entrega antes do merge | Guia prático | [Revisar change e Pull Request](Guia-Revisar-Change-e-PR) |
+| Definir regras para o time | Guia prático | [Governança corporativa](Guia-Governanca-Corporativa) |
+| Consultar comandos e artefatos | Referência | [Workflow e comandos](Referencia-Workflow-e-Comandos) |
+| Consultar uma sigla, como PR ou ADR | Referência | [Glossário](Referencia-Glossario) |
+| Criar fluxos e gráficos consistentes | Referência | [Padrões visuais](Referencia-Padroes-Visuais) |
+| Entender SDD, BDD, TDD e ADR | Explicação | [SDD e práticas relacionadas](Explicacao-SDD-e-Praticas-Relacionadas) |
+| Entender IA, agentes e contexto | Explicação | [IA e agentes no SDD](Explicacao-IA-e-Agentes) |
+| Entender rastreabilidade e drift | Explicação | [Rastreabilidade e drift](Explicacao-Rastreabilidade-e-Drift) |
 
 ## O mapa Diátaxis desta Wiki
 

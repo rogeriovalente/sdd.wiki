@@ -214,7 +214,6 @@ Você concluiu o tutorial quando outra pessoa consegue responder, usando apenas 
 
 ## Próximos passos
 
-- [[Adoção em projeto brownfield|Tutorial-Brownfield]]
-- [[Alterar uma spec após o apply|Guia-Alterar-Spec-Apos-Apply]]
-- [[Revisar change e Pull Request|Guia-Revisar-Change-e-PR]]
-
+- [Adoção em projeto brownfield](Tutorial-Brownfield)
+- [Alterar uma spec após o apply](Guia-Alterar-Spec-Apos-Apply)
+- [Revisar change e Pull Request](Guia-Revisar-Change-e-PR)
