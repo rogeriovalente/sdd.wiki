@@ -1,0 +1,31 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Exemplo ilustrativo de lead time mediano das changes por mês",
+  "data": {
+    "values": [
+      {"mes": "2026-07", "dias": 8.2},
+      {"mes": "2026-08", "dias": 6.4},
+      {"mes": "2026-09", "dias": 5.7}
+    ]
+  },
+  "width": 640,
+  "height": 320,
+  "mark": {"type": "line", "point": true},
+  "encoding": {
+    "x": {
+      "field": "mes",
+      "type": "ordinal",
+      "title": "Mês"
+    },
+    "y": {
+      "field": "dias",
+      "type": "quantitative",
+      "title": "Lead time mediano (dias)",
+      "scale": {"zero": true}
+    },
+    "tooltip": [
+      {"field": "mes", "type": "ordinal", "title": "Mês"},
+      {"field": "dias", "type": "quantitative", "title": "Mediana (dias)"}
+    ]
+  }
+}
