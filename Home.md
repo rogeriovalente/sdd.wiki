@@ -1,6 +1,6 @@
 # SDD e OpenSpec
 
-> Guia corporativo para desenvolvimento orientado por especificações com apoio de IA e agentes.
+> Um guia para desenvolvimento orientado por especificações com apoio de IA e agentes.
 
 Esta Wiki apresenta conceitos, práticas, referências e decisões de governança para adotar **Spec-Driven Development (SDD)** com **OpenSpec**. O conteúdo foi organizado pelo framework **Diátaxis**, separando aprendizagem, execução, consulta e compreensão.
 
